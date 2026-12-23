@@ -1,6 +1,5 @@
 {
   "schemaVersion": 2,
-  "publicationOrigin": "https://echoraiders-kjzv7b7l.manus.game",
   "title": "ECHO RAIDERS",
   "description": "A lightweight cyberpunk 2D arena shooter where knowledge is a weapon.",
   "defaultCaptions": {
@@ -10,14 +9,6 @@
     "discord": "ECHO RAIDERS — shoot, solve, survive."
   },
   "assets": {
-    "favicon": {
-      "digest": "sha256:9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7",
-      "path": "share/9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7.png",
-      "mime": "image/png",
-      "width": 128,
-      "height": 128,
-      "sizeBytes": 960,
-      "sourcePath": "assets/favicon.png"
-    }
+    "favicon": "assets/favicon.png"
   }
 }
