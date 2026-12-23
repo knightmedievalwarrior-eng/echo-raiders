@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "kind": "scene",
+      "path": "res://test/echo_test.tscn",
+      "expect": "[echo-raiders-tests] PASS:",
+      "profile": "source"
+    },
+    {
+      "kind": "script",
+      "path": "res://tools/verify_exported_pack.gd",
+      "expect": "[exported-pack] PASS:",
+      "profile": "pack"
+    }
+  ]
+}

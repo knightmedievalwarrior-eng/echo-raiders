@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "groups": {
+    "ungrouped": {
+      "name": "Ungrouped",
+      "order": 10
+    }
+  },
+  "bundles": {},
+  "assets": {
+    "assets/favicon.png": {
+      "path": "/manus-storage/public/game/sha256/9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7.png",
+      "sha256": "sha256:9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7",
+      "size": 960,
+      "assetType": "image",
+      "groupId": "ungrouped",
+      "used": true
+    }
+  }
+}

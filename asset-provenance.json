@@ -1,0 +1,157 @@
+{
+  "assets": {
+    "assets/favicon.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "game-sharing.json",
+        "project.godot"
+      ],
+      "regions": [],
+      "sha256": "sha256:9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7",
+      "shipped": true,
+      "size": 960,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "game-sharing.json",
+        "project.godot"
+      ],
+      "used": true,
+      "usedBy": []
+    }
+  },
+  "discoveries": {},
+  "downloads": {},
+  "export": {
+    "coverage": "verified",
+    "hostMedia": [
+      {
+        "contentMatches": [],
+        "path": "index.apple-touch-icon.png",
+        "sha256": "sha256:5ceca6733edd13c02009e7d04273f7aa65c02c987ff0f06b46f99b5d04d3a5ad",
+        "size": 4646,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "index.icon.png",
+        "sha256": "sha256:a3eac56aecb167f7cd4c7cd708481ff3585ece03aeff2367fefccb901599141d",
+        "size": 1139,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "index.png",
+        "sha256": "sha256:3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+        "size": 21443,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "share/9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7.png",
+        "sha256": "sha256:9193e5e2a4cc500fb21d3a980d3b54d09e6700f4116d33d4bb8e9edf26c426e7",
+        "size": 960,
+        "sourcePaths": [
+          "assets/favicon.png"
+        ]
+      }
+    ],
+    "pckSha256": "sha256:def91de80e9e4d8cccce162a6ddc088f3d335f2bc8bda0ad42d1a685d95f9618",
+    "profile": "release",
+    "sourceFingerprint": "sha256:44fde84fa3d8d8b691770280e5e60d5e247ce74f5c8d2e99b82373d03459a290"
+  },
+  "procedures": {},
+  "summary": {
+    "ancestry": {
+      "ai": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "catalog": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "procedural": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      }
+    },
+    "derivatives": {
+      "retained": 0,
+      "shipped": 0,
+      "used": 0
+    },
+    "exportedHostMedia": {
+      "paths": 4,
+      "uniqueHashes": 4,
+      "unmatchedSourcePaths": 3
+    },
+    "files": {
+      "downloaded": 0,
+      "retained": 1,
+      "shipped": 1,
+      "used": 1
+    },
+    "origins": {
+      "ai": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "catalog": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "derivative": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "external": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "procedural": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "template": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "unknown": {
+        "retained": 1,
+        "shipped": 1,
+        "used": 1
+      }
+    },
+    "packs": {
+      "discovered": 0,
+      "downloaded": 0,
+      "shipped": 0,
+      "used": 0
+    },
+    "proceduralSystems": {
+      "retained": 0,
+      "used": 0
+    },
+    "spriteRegions": {
+      "retained": 0,
+      "shipped": 0,
+      "used": 0
+    }
+  },
+  "version": 1
+}
